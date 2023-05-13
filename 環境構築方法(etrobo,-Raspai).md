@@ -23,6 +23,7 @@
 2. インストール後、左下の「Connect to WSL」、または緑の部分をクリックし、WSLを起動させる。
 3. WSLのフォルダは、ネットワークにて「\\wsl$」 で検索しないと出てこないため注意
 <br>
+# Raspai環境の構築方法について
 Raspaiの構築方法は以下のリンクと画像参考に<br>
 https://github.com/ETrobocon/RasPike/wiki<br>
 
