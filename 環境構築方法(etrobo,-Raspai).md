@@ -21,8 +21,8 @@
 1. Vscodeを立ち上げ、拡張機能で「WSL」をインストールする。<br>
 ※「Remote WSL」は上記の名称に変えているので注意
 2. インストール後、左下の「Connect to WSL」、または緑の部分をクリックし、WSLを起動させる。
-3. WSLのフォルダは、ネットワークにて「\\wsl$」 で検索しないと出てこないため注意
-<br>
+3. WSLのフォルダは、ネットワークにて「\\wsl$」 で検索しないと出てこないため注意<br><br><br>
+
 # Raspai環境の構築方法について
 Raspaiの構築方法は以下のリンクと画像参考に<br>
 https://github.com/ETrobocon/RasPike/wiki<br>
