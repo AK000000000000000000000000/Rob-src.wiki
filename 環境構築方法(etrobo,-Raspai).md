@@ -26,6 +26,7 @@
 # Raspai環境の構築方法について
 Raspaiの構築方法は以下のリンクと画像参考に<br>
 https://github.com/ETrobocon/RasPike/wiki<br>
-
+![Ras1](https://github.com/AK000000000000000000000000/Rob-src/assets/133215169/808c3614-332d-4f03-94fd-8939654e9559)
+![Ras2](https://github.com/AK000000000000000000000000/Rob-src/assets/133215169/110aca68-26f0-441d-9353-ac0dc0280c0d)
 
 
